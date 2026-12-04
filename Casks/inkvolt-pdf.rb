@@ -1,6 +1,6 @@
 cask "inkvolt-pdf" do
-  version "1.14.0"
-  sha256 "1f314fb449d416ba315ee0490fb166ea650328430aeabc0bee02f9a56752aeb9"
+  version "1.15.0"
+  sha256 "fdeba7440e10756ac8e1b55be20f6fb52b08b35270fceec4034826c638db8ae0"
 
   url "https://github.com/gabandres/inkvolt/releases/download/pdf-mac-v#{version}/Inkvolt-PDF-#{version}.dmg"
   name "Inkvolt PDF"
